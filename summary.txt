@@ -1,0 +1,8 @@
+STUDENT PERFORMANCE SUMMARY
+Students analysed: 80
+Class average: 70.86
+Strongest subject: english (74.04); weakest: math (66.74)
+Pass percentage: 97.5%
+Top performer: Suresh R (95.4)
+Attendance vs score correlation: 0.64
+Study hours vs score correlation: 0.77
